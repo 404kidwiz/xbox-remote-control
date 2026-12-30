@@ -1,10 +1,19 @@
-# xbox-remote-control
+<a name="xbox-remote-control"></a>![Xbox Remote Control — A laptop and game controller share a red signal above the desk.](assets/skill-cover.png)
 
-![A laptop showing a settings panel, linked by a glowing arc to a game controller](assets/banner.jpg)
+**Xbox Remote Control lets a coding agent navigate console settings through Xbox Remote Play in your browser.**
 
-An agent skill for operating an Xbox console from a computer: console settings and the menus of any game or app on it.
+[Requirements](#requirements) · [Install](#install) · [Scope and limits](#scope-and-limits)
 
-A retail Xbox exposes no LAN configuration API, so the skill uses Xbox Remote Play in a browser. The console streams its screen into a page, a small script presents a virtual gamepad to that page, and the agent reads screenshots to decide each press.
+<details>
+<summary><strong>Try a settings check</strong></summary>
+
+Show me where to find the controller vibration setting. Read the current value from the screen and stop there. Leave every setting unchanged.
+
+</details>
+
+Remote Play streams the console screen into a browser tab. The skill sends one virtual gamepad input at a time, checks the screen and hands control back to you.
+
+**Menus and settings only.** No competitive play, purchases, uninstalls or account changes.
 
 ## What is in here
 
